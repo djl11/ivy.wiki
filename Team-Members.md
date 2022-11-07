@@ -16,6 +16,8 @@ As a team member, you'll find in this section all the guides that relate to the 
     * [Reviewing Ivy API Extensions PRs](#Reviewing-Ivy-API-Extensions-PRs)
     * [Reviewing Frontend API PRs](#Reviewing-Frontend-API-PRs)
     * [Reviewing Issues](#Reviewing-Issues)
+    * [Implementing Frontends](#Implementing-Frontends)
+    * [Implementing Extensions](#Implementing-Extensions)
     * [Additional Shared Tasks](#Additional-Shared-Tasks)
 
 ## Generalities
@@ -272,6 +274,67 @@ If this issue is a genuine issue raised by a member of the community, then you s
 If this issue does not have the label “Sub Task”, but it is clearly a sub task which is stemming from a ToDo list issue, then you should modify the title such that it contains no spaces, and is simply the subtask name as it should appear in the ToDo lists (usually just a function name). Once you have modified the issue title, you should then manually add the label “Sub Task”, and you can then un-assign yourself from the issue.
 
 In order to avoid the Issue appearing in the Issue Dashboard, you should make sure to always respond to the author's messages in some form, so that they are never the last person to message on the Issue (which will always cause it to appear in the dashboard). If they have said something which doesn’t warrant a response such as “okay, I will work on it”, then you can simply reply with a 👍 to their message, and this will register as a response. This will keep your Issues away from the dashboard, and keep you in the clear so none of us need to chase after you !
+
+### Implementing Frontends
+
+**Overview**
+
+The task is simple: implement frontend functions listed in these GitHub ToDo lists that correspond to the [Jax](https://github.com/unifyai/ivy/issues?q=is%3Aopen+is%3Aissue+label%3A%22JAX+Frontend%22+label%3AToDo), [Numpy](https://github.com/unifyai/ivy/issues?q=is%3Aopen+is%3Aissue+label%3A%22Numpy+Frontend%22+label%3AToDo), [Tensorflow](https://github.com/unifyai/ivy/issues?q=is%3Aopen+is%3Aissue+label%3A%22Tensorflow+Frontend%22+label%3AToDo), and [Torch](https://github.com/unifyai/ivy/issues?q=is%3Aopen+is%3Aissue+label%3A%22Torch+Frontend%22+label%3AToDo) frameworks, so that they adhere to the implementation, formatting and testing requirements outlined in the guide. 
+
+
+**Task details**
+
+The [open task](https://lets-unify.ai/ivy/contributing/4_open_tasks.html#frontend-apis) section in the contributor guide was recently updated with many more details, outlining how each frontend function should be implemented, formatted and tested.
+
+Once you allocate yourself to a desired function, it is your responsibility to determine which aspects to focus on, and how to track your own progress as you work through.
+
+A non-exhaustive list of things to consider for each function are:
+
+1. Implement the frontend function according to its native arguments and behaviour
+2. Implement its hypothesis test 
+3. Get the unit test passing
+4. Docstrings and type hints are not required
+
+There are a series of guides with examples for the frontend task as your ground-truth reference for what needs to be added.
+
+[Frontend Guide](https://lets-unify.ai/ivy/deep_dive/16_ivy_frontends.html)
+[Frontend Hypothesis Test Guide](https://lets-unify.ai/ivy/deep_dive/17_ivy_frontends_tests.html)
+
+**Special Cases**
+
+As we won’t be adding new features until the next release, if a function has a native implementation in most/all frameworks but is absent in Ivy, please open an issue (or convert your existing issue) requesting the function to be added in the backends. You should add the label “future release” to the issue.
+
+If a function is not present in Ivy and is only unique to one or two frontends, [composition](https://lets-unify.ai/ivy/deep_dive/16_ivy_frontends.html#compositions) is required.
+
+**Hypothesis**
+
+The hypothesis module is one of the steepest learning curves, and so it’s useful to go through some general tutorials beforehand. [Aarsh Chaube](mailto:aarsh.chaube@deep-ivy.com) has helpfully found these [tutorials](https://github.com/rsokl/testing-tutorial/tree/main) and this [workshop](https://www.youtube.com/watch?v=uQw7BBs5F3w), which are both very useful starting points. The answers to the exercises for the tutorials are in the [instructor](https://github.com/rsokl/testing-tutorial/tree/instructors) branch of the repository.
+
+We should not skip data examples ([a](https://github.com/unifyai/ivy/blob/e5ec23cd3883458d459cc239333b2ba2066139ab/ivy_tests/test_ivy/test_functional/test_core/test_elementwise.py#L107), [b](https://github.com/unifyai/ivy/blob/e5ec23cd3883458d459cc239333b2ba2066139ab/ivy_tests/test_ivy/test_functional/test_core/test_image.py#L34)) or generate examples ([c](https://github.com/unifyai/ivy/blob/e5ec23cd3883458d459cc239333b2ba2066139ab/ivy_tests/test_ivy/test_functional/test_core/test_manipulation.py#L54), [d](https://github.com/unifyai/ivy/blob/e5ec23cd3883458d459cc239333b2ba2066139ab/ivy_tests/test_ivy/test_functional/test_core/test_dtype.py#L281)) in the test body, this should all be handled in the hypothesis generation itself. The hypothesis tests are explained in more detail [here](https://lets-unify.ai/ivy/deep_dive/15_ivy_tests.html#id2).
+
+**Requesting Help**
+
+If you hit a brick wall, and you’re not exactly sure how to proceed with the task, then just create a new card in the "Need Help" section of the Trello board dedicated to individual tasks, and then Dan or someone else in the team will also take a look ! If a PR has already been created, please also add this, as well as any extra info which might be helpful.
+
+
+## Implementing Extensions
+
+**Overview**
+Your task is to implement functions listed in this [GitHub ToDo list](https://github.com/unifyai/ivy/issues/3856) so that they adhere to the implementation, formatting and testing requirements outlined in the guide. 
+
+**Taks Details**
+The Contributor guide was updated with the [Ivy API Extensions](https://lets-unify.ai/ivy/contributing/open_tasks.html#ivy-api-extensions) section providing the details for adding new functions to Ivy’s functional API. 
+
+Please ensure that the following steps are carried out:
+* Decide what features and arguments each function should have taking into consideration the [Superset Behaviour](https://lets-unify.ai/ivy/deep_dive/2_superset_behaviour.html) section.
+* Implement the function in [Ivy API](https://lets-unify.ai/ivy/deep_dive/0_navigating_the_code.html#ivy-api), also adding Array and Container instances if they can be supported.
+* Implement the function in each [backend API](https://lets-unify.ai/ivy/deep_dive/0_navigating_the_code.html#backend-api).
+* Implement the [test](https://lets-unify.ai/ivy/deep_dive/15_ivy_tests.html) for the new function.
+
+All the implementations have to be placed in the corresponding extensions directories.
+
+Please refer to the [contributor guide ](https://lets-unify.ai/ivy/deep_dive/2_superset_behaviour.html)or post a question in the internal discussion thread.
+Feel free to create a PR to be reviewed by your POC (point of contact) and reference the PR/commit once completed in the PR/Commit column.
 
 ### Additional Shared Tasks
 On top of the recurring tasks listed above, you will find other shared tasks on which you can work on in the Shared Tasks section of the project tab, along with their individual instructions.
