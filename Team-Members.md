@@ -38,7 +38,7 @@ Consequently, you should follow the below list when giving priorities to your ta
 ### The Projects Tab
 To make it easier to find issues of interest to work on, you can use the "Projects" tab in the repository which divides the currently open issues into the following groups:
 * Individual Tasks: Includes all issues that were opened that relate to individual tasks requiring the creation of PRs at a certain point. This section is mostly useful for reviewers who want to keep track of the progress in the task they opened.
-* Shared Tasks: Groups all the shared tasks lists and their instructions, except for the reviewing tasks for which you can find more details [below](#Shared-Tasks)
+* Shared Tasks: Groups all the shared tasks lists and their instructions, except for the reviewing tasks as well as front-ends and extensions implementations, for which you can find more details [below](#Shared-Tasks)
 * Jax (resp Numpy, Tensorflow, Torch) Frontends : Includes all the Jax (resp Numpy, Tensorflow, Torch) Frontend To-do lists
    
 ### Implementing Functions
