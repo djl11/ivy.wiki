@@ -297,8 +297,8 @@ A non-exhaustive list of things to consider for each function are:
 
 There are a series of guides with examples for the frontend task as your ground-truth reference for what needs to be added.
 
-[Frontend Guide](https://lets-unify.ai/ivy/deep_dive/16_ivy_frontends.html)
-[Frontend Hypothesis Test Guide](https://lets-unify.ai/ivy/deep_dive/17_ivy_frontends_tests.html)
+* [Frontend Guide](https://lets-unify.ai/ivy/deep_dive/16_ivy_frontends.html)
+* [Frontend Hypothesis Test Guide](https://lets-unify.ai/ivy/deep_dive/17_ivy_frontends_tests.html)
 
 **Special Cases**
 
