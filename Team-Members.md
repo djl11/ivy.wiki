@@ -3,6 +3,7 @@ As a team member, you'll find in this section all the guides that relate to the 
 ## Contents
 1. [Generalities](#Generalities)
     * [The Overall Workflow](#The-Overall-Workflow)
+    * [The Projects Tab](#The-Projects-Tab)
     * [Implementing Functions](#Implementing-Functions)
     * [Fixing Tests](#Fixing-Tests)
     * [Requesting Reviews](#Requesting-Reviews)
@@ -32,6 +33,12 @@ Consequently, you should follow the below list when giving priorities to your ta
 9. Fix-up stateful submodules
 10. Implement front-ends 
 
+### The Projects Tab
+To make it easier to find issues of interest to work on, you can use the "Projects" tab in the repository which divides the currently open issues into the following groups:
+* Individual Tasks: Includes all issues that were opened that relate to individual tasks requiring the creation of PRs at a certain point. This section is mostly useful for reviewers who want to keep track of the progress in the task they opened.
+* Shared Tasks: Groups all the shared tasks lists and their instructions, except for the reviewing tasks for which you can find more details [below](#Shared-Tasks)
+* Jax (resp Numpy, Tensorflow, Torch) Frontends : Includes all the Jax (resp Numpy, Tensorflow, Torch) Frontend To-do lists
+   
 ### Implementing Functions
 When working on functions implementations, you can refer to the different [ToDo list issues](https://lets-unify.ai/ivy/contributing/1_the_basics.html#todo-list-issues) which are used to group high-level tasks into a list of sub-tasks that you can work on individually. Applicants must comment on the ToDo list issue in order to get their issue added to the todo list, as they do not have write privileges on the main ToDo list comment. However, as members of the Ivy team, we do all have access to modify the ToDo list comment. Therefore, when self-assigning a sub-task to work on, you should simply modify this list directly, replacing the sub-task text with the issue reference directly, rather than adding a new comment at the bottom.
 
