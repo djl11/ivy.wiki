@@ -118,7 +118,7 @@ Slower running tests include the **four array-api** tests and **test-ivy**.
 If at any point you spot a small bug in Ivy which has nothing to do with your individual task or your shared task, you are more than welcome to quickly push a fix for this! If you’re not 100% sure if the fix is correct, then you can ask your point-of-contact about it, or create a PR. The main point being: you should not feel limited to the realm of your individual or shared tasks when it comes to small quick and easy fixes. While it’s on your radar, you might as well quickly push a fix !
 
 ## Individual Tasks
-For dealing with individual tasks, we've decided to use [Trello](https://trello.com/b/PXx6a9vi/individual-tasks-dashboard) boards as it makes managing and attributing tasks easier. This section will explain how to interact with the board.
+For dealing with individual tasks, we've decided to use Trello boards as it makes managing and attributing tasks easier. This section will explain how to interact with the board.
 Firstly, do not create or delete any custom fields even if you aren't using them, as this would delete the field from all the cards and dashboards.
 Instructions specific to trello:
 1. When a new task is created , the author of the task needs to create a card in the unassigned list, filling up all the required details and adding the appropriate labels.
