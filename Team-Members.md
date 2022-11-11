@@ -120,28 +120,32 @@ If at any point you spot a small bug in Ivy which has nothing to do with your in
 ## Individual Tasks
 For dealing with individual tasks, we've decided to use Trello boards as it makes managing and attributing tasks easier. This section will explain how to interact with the board.
 Firstly, do not create or delete any custom fields even if you aren't using them, as this would delete the field from all the cards and dashboards.
-Instructions specific to trello:
-1. When a new task is created , the author of the task needs to create a card in the unassigned list, filling up all the required details and adding the appropriate labels.
-2. If someone is interested in a task, they should enter their name in the designated custom field "interested".  
-3. When the task's author assigns an individual to a task, they should add them as a member to the card. This would automatically add the card to the adjacent list "Todo".  
-4. If a task is present in either the Todo or "WIP" list, you are encouraged to select one of the options from the status fields indicating your progress on that particular task.  
-5. Once a task is completed, you can just drag and drop your card to the done list, which would also update the card's status to "done."  
-6. If you would like to see all the cards that are assigned to you, you could use the filter and select the option "Cards assigned to me", which would display all the cards that have been assigned to you.If you have any cards assigned to you in the “Awaiting Review” list then most likely you have a PR assigned to you awaiting your review.  Once you have reviewed the PR assigned to you , you could change the Status to either “Approved” or “Reviewed”.
-7. If anyone has been assigned an individual task for which you are required to create a PR and would want to get it reviewed by your reviewer, you would need to first change the status field to “In Review” and add your reviewer as a member to your card.
+Instructions specific to Trello:
+1. When a new task is created, the author must create a card in the unassigned list, filling in all of the required details and labeling it appropriately.
+2. If someone is interested in a task, they should enter their name in the "Interested" custom field.
+When the task's author assigns someone to a task, they should add them to the card as a member. This automatically adds the card to the adjacent "Todo" list.
+3. If a task appears in either the Todo or "Work In Progress" lists, you are encouraged to select one of the status field options indicating your progress on that task.
+4. When you finish a task, simply drag and drop your card to the done list, which will also change the card's status to "Done."
+5. If you want to see all of the cards that have been assigned to you, you can use the filter and select "Cards assigned to me," which will display all of the cards that have been assigned to you.
+6. If you have any cards in the "Awaiting Review" list, you most likely have a PR assigned to you that needs to be reviewed.
+After reviewing the PR assigned to you, you can change the Status to "Approved" or "Reviewed."
+7. If you have been assigned an individual task for which you must create a PR and want it reviewed by your reviewer, you must first change the status field to "In Review" and add your reviewer as a member to your card.
 
 **Creation**
 
-Everyone on the team is totally entitled and is encouraged to author their own tasks in the individual task sheet. This applies both to senior members of the team and also to fresh interns. With so many pairs of eyes working on different areas of the code, general problems with parts of the code, new things to fix, or better design decisions can reveal themselves to anyone within the team. If/when this happens, you do not need to message me or your point of contact about it. Just explain it in a new individual task. You can then either assign yourself and get to work, or leave it for someone else if you are in the middle of something else or if your plate is full in general. Worst case scenario the task is not necessary or there is a flaw in your logic, but this is very easy to undo if that’s the case. It is much better that you proactively add new tasks (which understandably might include some mistakes) than wait for Dan to give the all-clear on every task before it gets added 🙂 If you’re not sure, you are welcome to add the task already, and then also ask either Dan or your point of contact if they think anything should be improved with the description etc.
+Everyone on the team is totally entitled and is encouraged to author their own tasks in the individual task dashboard. This applies both to senior members of the team and also to fresh interns. With so many pairs of eyes working on different areas of the code, general problems with parts of the code, new things to fix, or better design decisions can reveal themselves to anyone within the team. If/when this happens, you do not need to message me or your point of contact about it. Just explain it in a new individual task. You can then either assign yourself and get to work, or leave it for someone else if you are in the middle of something else or if your plate is full in general. Worst case scenario the task is not necessary or there is a flaw in your logic, but this is very easy to undo if that’s the case. I would always much rather you proactively add new tasks (which understandably might include some mistakes) than wait for me to give the all-clear on every task before it gets added 🙂 If you’re not sure, you are welcome to add the task already, and then also ask either myself or your point of contact if we think anything should be improved with the description etc.
 
 **Interest**
 
-You should regularly check this spreadsheet for new tasks, and when you find a task that you like the sound of, you should add your name in the “Interested” Custom Field to flag that you are interested in working on this task. You could still add your name beside other’s names in the interested field, you are not restricted to add your name to tasks which have no one in the “Interested” field.
-
-You are encouraged to continue adding your name under Interested even after the task has been assigned. Sometimes individual tasks are changed to paired tasks halfway through, based on the complexity of the task and the amount of requested tasks among the team. Therefore, you might still be assigned to help out with the task eventually.
+You should regularly check this Dashboard for new tasks, and when you find a task that you like the sound of, you should add your name in the “Interested” Custom Field to flag that you are interested in working on this task. You could still add your name beside other’s names in the interested field, you are not restricted to add your name to tasks which have no one in the “Interested” field.
 
 **Assignment**
 
-Once a task has been on the dashboard for at least a few hours, If you are the only person in the “Interested” field and you have no other individual task that is either a Work in Progress or a Todo  task, feel free to add yourself as a member to the relevant card.
+If you are the only person in the "Interested" field and you have no other individual task that is either a Work in Progress or a Todo task, feel free to add yourself as a member to the relevant card after it has been on the dashboard for at least a few hours.
+
+The person assigned to a task first should assume responsibility for leading the task and acting as the point of contact for the other assignees.
+
+If you are interested in a task that has already been assigned to someone, you may contact the task's primary assignee and assign yourself to the task, as long as the total number of assignees to a task does not exceed three..Sometimes individual tasks are changed to paired tasks halfway through, based on the complexity of the task and the amount of requested tasks among the team. Therefore, you could assign yourself to help out with the task.
 
 **Status**
 
@@ -167,7 +171,7 @@ If you are having difficulties, or would like to explain why things are taking l
 
 **Filter Tasks Assigned to You**
 
-To navigate to the tasks which have been assigned to you, you could use Trello’s in built filter feature to view the cards that have been assigned to you .
+To navigate to the tasks which have been assigned to you, you could use Trello’s in built filter feature to view the cards that have been assigned to you.
 
 **Offering Help**
 
