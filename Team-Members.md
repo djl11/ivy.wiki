@@ -13,7 +13,7 @@ As a team member, you'll find in this section all the guides that relate to the 
 3. [Shared Tasks](#Shared-Tasks) 
     * [General PR Review Steps](#General-PR-Review-Steps)
     * [Reviewing Reformatting PRs](#Reviewing-Reformatting-PRs)
-    * [Reviewing Experimental API PRs](#Reviewing-Ivy-API-Extensions-PRs)
+    * [Reviewing Experimental API PRs](#Reviewing-Experimental-API-PRs)
     * [Reviewing Frontend API PRs](#Reviewing-Frontend-API-PRs)
     * [Reviewing Issues](#Reviewing-Issues)
     * [Implementing Frontends](#Implementing-Frontends)
